@@ -3,7 +3,7 @@
 * [Apply Bleed Condition to Target](#apply-bleed-condition)
 
 ## Apply Bleed Condition
-This macro adds the selected armor set to all target tokens.
+This macro needs to be placed in the Successful attack field for a weapon. Upon a successful attack, it will check if the AP of the struck location is <= 1, if so, it applies a bleed condition.
 ```javascript
 let data = JSON.parse(args[0])
 let target = canvas.tokens.get(data.speakerDefend.token);
